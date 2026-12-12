@@ -1,0 +1,385 @@
+Total slides: 24
+
+==================================================
+SLIDE 1: No Title
+==================================================
+  [Text] BSIT CAPSTONE PRE-ORAL DEFENSE
+  [Text] Barangay Health Worker Management System (BHWMS)
+  [Text] Featuring Public Community Health Services Portal for Barangay Poblacion, New Lucena, Iloilo
+  [Text] RESEARCHERS & CAPSTONE TEAM MEMBERS:
+  [Text] •  Rey John Acma
+  [Text] Lead Systems Architect & Full-Stack Developer
+  [Text] •  Christian Prindol
+  [Text] Database Administrator & Data Modeling
+  [Text] •  Laila Mae Suarez
+  [Text] Systems Analyst & Field Requirements Lead
+  [Text] •  Chery Lou Salvado
+  [Text] UI/UX Designer & Frontend Quality Assurance
+  [Text] •  Angela Luna Deramos
+  [Text] Technical Writer & Documentation Specialist
+  [Text] •  Jaina Rose Demegillo
+  [Text] Testing Coordinator & ISO 25010 Evaluator
+
+==================================================
+SLIDE 2: No Title
+==================================================
+  [Text] PROJECT TITLE
+  [Text] Title of the Capstone Project
+  [Text] Barangay Health Worker Management System (BHWMS) • Poblacion, New Lucena, Iloilo • Capstone Defense
+  [Text] BARANGAY HEALTH WORKER MANAGEMENT SYSTEM (BHWMS) FEATURING PUBLIC COMMUNITY HEALTH SERVICES PORTAL
+  [Text] Local Beneficiary & Geographic Setting:
+  [Text] Barangay Poblacion, Municipality of New Lucena, Province of Iloilo(Covering 7 Designated Sitios: Turil, Ubos, Takas, Bangga, Kakugnan, Kigyan, Kanyugan)
+  [Text] Academic Institution:
+  [Text] Iloilo Science and Technology University (ISAT U)College of Information and Communications Technology
+
+==================================================
+SLIDE 3: No Title
+==================================================
+  [Text] CHAPTER I: INTRODUCTION
+  [Text] Background of the Study
+  [Text] Barangay Health Worker Management System (BHWMS) • Poblacion, New Lucena, Iloilo • Capstone Defense
+  [Text] 1. Frontline Community Healthcare in Brgy. Poblacion
+  [Text] Barangay Health Workers (BHWs) serve as volunteers on the front line of community health across 7 designated Sitios (Turil, Ubos, Takas, Bangga, Kakugnan, Kigyan, Kanyugan) in Poblacion, New Lucena, Iloilo.
+  [Text] 2. Limitations of Manual Paper-Based Recordkeeping
+  [Text] Paper records are easily torn, misplaced, or ruined by rain during field rounds. Retrieving patient history takes up to 15 minutes, scheduled visits lack location proof, and monthly tallying causes manual errors.
+  [Text] 3. Community Information Gap for Residents
+  [Text] Announcements for infant immunization schedules, maternal prenatal clinics, and health check-ups were previously shared only via word-of-mouth or physical posters, leaving many households uninformed.
+  [Text] 4. The BHWMS Digital Solution
+  [Text] Provides a centralized relational database, automated BHW zone allocations, house-to-house GPS location verification, digitized maternal/child health forms, and an open public health services portal.
+
+==================================================
+SLIDE 4: No Title
+==================================================
+  [Text] CHAPTER I: INTRODUCTION
+  [Text] Objectives of the Study
+  [Text] Barangay Health Worker Management System (BHWMS) • Poblacion, New Lucena, Iloilo • Capstone Defense
+  [Text] GENERAL OBJECTIVE:
+  [Text] To design, develop, and evaluate the Barangay Health Worker Management System (BHWMS) featuring a public community health services portal to digitize health recordkeeping, coordinate field visits, verify worker locations, and keep residents informed.
+  [Text] SPECIFIC OBJECTIVES (The study specifically aimed to):
+  [Text] 1. Develop a secure centralized database for household profiles and resident health records.
+  [Text] 2. Implement role-based account management and assign health workers across all designated Sitios.
+  [Text] 3. Provide house-to-house visit scheduling and field verification using device geolocation coordinates.
+  [Text] 4. Create a public community portal for residents to view healthcare announcements, clinic schedules, and submit service requests.
+  [Text] 5. Digitize maternal prenatal and infant immunization health tracking forms for frontline health workers.
+  [Text] 6. Automate the generation of operational health summary reports and monthly community health statistics.
+  [Text] 7. Evaluate the software quality of the developed system in accordance with the ISO/IEC 25010 standard.
+
+==================================================
+SLIDE 5: No Title
+==================================================
+  [Text] CHAPTER I: INTRODUCTION
+  [Text] Conceptual Framework (IPO Model)
+  [Text] Barangay Health Worker Management System (BHWMS) • Poblacion, New Lucena, Iloilo • Capstone Defense
+  [Text] Input-Process-Output (IPO) Paradigm:
+  [Text] INPUT:
+  [Text] User credentials, resident records, household data, Sitio assignments, visit schedules, GPS coordinates, vital signs, public health advisories.
+  [Text] PROCESS:
+  [Text] User authentication, health profiling, Sitio zone allocation, visit scheduling, location checking, maternal/vaccine tracking, summary reporting.
+  [Text] OUTPUT:
+  [Text] Barangay Health Worker Management System (BHWMS) Featuring Public Community Health Services Portal.
+  [Text] FEEDBACK / EVALUATION:
+  [Text] System Evaluation using ISO/IEC 25010 Software Quality Standards feeding back into system refinement.
+  [Picture shape: Picture 9]
+
+==================================================
+SLIDE 6: No Title
+==================================================
+  [Text] CHAPTER I: INTRODUCTION
+  [Text] Significance of the Study
+  [Text] Barangay Health Worker Management System (BHWMS) • Poblacion, New Lucena, Iloilo • Capstone Defense
+  [Text] Punong Barangay & Council
+  [Text] Gives local officials transparent visibility into community health indicators, supporting data-driven healthcare budgeting, medicine allocation, and health policy planning.
+  [Text] Health Supervisor & Midwife
+  [Text] Enables immediate oversight of field visit logs, immunization coverage rates, and generates automated DOH-ready monthly reports without paper delay.
+  [Text] Barangay Health Workers
+  [Text] Eliminates bulky logbooks, prevents misplaced files, automates distance validation for home visits, and makes resident health histories instantly searchable.
+  [Text] Barangay Residents & Families
+  [Text] Ensures accessible public health announcements, transparent clinic schedules, simple resident signup, and reliable BHW home visits across all 7 Sitios.
+  [Text] ISAT U & IT Department
+  [Text] Demonstrates the real-world application of Information Technology capstones in empowering local government health stations and rural governance.
+  [Text] Future Researchers
+  [Text] Serves as an empirical baseline and technical reference for future studies developing localized health information systems and GPS-assisted field tracking.
+
+==================================================
+SLIDE 7: No Title
+==================================================
+  [Text] CHAPTER I: INTRODUCTION
+  [Text] Scope and Limitations
+  [Text] Barangay Health Worker Management System (BHWMS) • Poblacion, New Lucena, Iloilo • Capstone Defense
+  [Text] PROJECT SCOPE:
+  [Text] • Geographic Locale: 7 designated Sitios of Barangay Poblacion, New Lucena, Iloilo (Turil, Ubos, Takas, Bangga, Kakugnan, Kigyan, Kanyugan).
+  [Text] • Role-Based Access: Punong Barangay (Admin), Health Supervisor (Secretary), Barangay Health Workers (BHWs), and Residents.
+  [Text] • Core Functional Modules: Centralized resident registry, household profiling, BHW zone allocation, house-to-house scheduling, and GPS visit logging.
+  [Text] • Digitized Health Forms: Maternal prenatal tracking and child immunization record management.
+  [Text] • Interactive Geolocation Map: Color-coded markers, Sitio clusters, distance auditing via device coordinates.
+  [Text] • Public Portal: Free public access for residents to view schedules, programs, and request assistance.
+  [Text] PROJECT DELIMITATIONS:
+  [Text] • Web Application Platform: Built as a responsive web system accessible via modern browsers on PCs, laptops, and smartphones.
+  [Text] • Staff vs. Public Boundary: Residents can view public advisories, submit service requests, and view family profiles; clinical health record editing is restricted to authorized health staff.
+  [Text] • GPS Accuracy: Dependent on the client hardware sensor and network availability of the BHW's device during field rounds.
+  [Text] • SMS Integration: Does not send automated SMS telco text messages (relies on real-time web portal updates).
+  [Text] • Administrative Health Scope: Functions as an operational health records and field visit monitoring tool, not a diagnostic medical decision support system.
+
+==================================================
+SLIDE 8: No Title
+==================================================
+  [Text] CHAPTER II: REVIEW OF RELATED LITERATURE
+  [Text] Related Literature: Conceptual Foundations
+  [Text] Barangay Health Worker Management System (BHWMS) • Poblacion, New Lucena, Iloilo • Capstone Defense
+  [Text] Primary Community Healthcare & Health Worker Operations
+  [Text] Conceptual Basis: World Health Organization (WHO) & Department of Health (DOH)
+  [Text] Community health workers form the frontline foundation of primary healthcare delivery. Moving from paper records to organized digital tools significantly improves prenatal consultations, infant immunization coverage, and health surveillance.
+  [Text] Relational Database Management in Local Governance
+  [Text] Conceptual Basis: Modern Database & Information Management Principles
+  [Text] Relational DBMS architecture eliminates duplicate data, enforces referential integrity between household profiles and individual resident records, and enables rapid multi-user querying and automated operational reporting.
+  [Text] Location Intelligence & Field Verification Systems
+  [Text] Conceptual Basis: Geographic Information Systems (GIS) & Location Tracking
+  [Text] Capturing device coordinates during field rounds provides verifiable evidence of health worker attendance, validates proximity to households, and optimizes community healthcare resource distribution.
+  [Text] Software Quality Assessment & International Standards
+  [Text] Conceptual Basis: ISO/IEC 25010 System and Software Quality Standards
+  [Text] Standardized quality assessment across 8 core characteristics (Functional Suitability, Usability, Performance Efficiency, Security, etc.) provides a rigorous empirical framework for evaluating software with IT experts and end-users.
+
+==================================================
+SLIDE 9: No Title
+==================================================
+  [Text] CHAPTER II: REVIEW OF RELATED LITERATURE
+  [Text] Related Studies: Empirical Philippine Research
+  [Text] Barangay Health Worker Management System (BHWMS) • Poblacion, New Lucena, Iloilo • Capstone Defense
+  [Text] Barangay Health Information System (BHIS)
+  [Text] Context: Philippine Urban Barangay Health Implementation
+  [Text] Demonstrated that digitizing clinic records reduced resident lookup time from 15 minutes to seconds. However, it focused solely on walk-in visits and lacked field scheduling, Sitio assignments, and location verification.
+  [Text] Maternal & Child Health Tracking System
+  [Text] Context: Provincial Public Health Study
+  [Text] Digitized maternal care and immunization records, accelerating report preparation by 85%. However, it functioned as a standalone single-station application without zone allocations or public resident access.
+  [Text] Mobile Field Worker Tracker
+  [Text] Context: Field Activity Monitoring Study
+  [Text] Confirmed that location logging effectively validates field attendance and prevents reporting errors. However, it was limited to location tracking and lacked patient health records and clinical visit logs.
+  [Text] Rural Health Unit EMR System
+  [Text] Context: Regional Health Center Implementation (Western Visayas)
+  [Text] Evaluated electronic medical record systems in rural health stations. Highlighted issues where complex clinical software alienated volunteer workers, underscoring the need for intuitive, role-tailored interfaces.
+
+==================================================
+SLIDE 10: No Title
+==================================================
+  [Text] CHAPTER II: REVIEW OF RELATED LITERATURE
+  [Text] System Comparison Matrix
+  [Text] Barangay Health Worker Management System (BHWMS) • Poblacion, New Lucena, Iloilo • Capstone Defense
+  [Table: 10 rows x 6 cols]
+    | System Features & Capabilities | Barangay Health Information System | Maternal & Child Tracking System | Mobile Field Worker Tracker | Rural Health EMR System | BHWMS (Proposed System) |
+    | Centralized Resident & Household Profiling | ✓ | ✓ | ✗ | ✓ | ✓ |
+    | BHW Zone & Sitio Assignment Management (7 Sitios) | ✗ | ✗ | ✗ | ✗ | ✓ |
+    | House-to-House Visit Scheduling & Tracking | ✗ | ✓ | ✓ | ✗ | ✓ |
+    | GPS Geolocation Capture & Map Verification | ✗ | ✗ | ✓ | ✗ | ✓ |
+    | Digitized Maternal & Immunization Trackers | ✗ | ✓ | ✗ | ✓ | ✓ |
+    | Public Community Health Portal for Residents | ✗ | ✗ | ✗ | ✗ | ✓ |
+    | Multi-Role User Access Control (4 User Roles) | ✓ | ✗ | ✗ | ✓ | ✓ |
+    | Automated Summary & Report Generation | ✓ | ✓ | ✓ | ✓ | ✓ |
+    | Formal ISO/IEC 25010 Quality Evaluation | ✗ | ✗ | ✗ | ✗ | ✓ |
+
+==================================================
+SLIDE 11: No Title
+==================================================
+  [Text] CHAPTER III: METHODOLOGY
+  [Text] Software Development Life Cycle: Prototyping Model
+  [Text] Barangay Health Worker Management System (BHWMS) • Poblacion, New Lucena, Iloilo • Capstone Defense
+  [Text] Iterative Prototyping Phases:
+  [Text] 1. Requirements Gathering: Interviews with Punong Barangay, Rural Health Midwife, and active BHWs; review of paper family index cards and logbooks.
+  [Text] 2. Quick Design: UI mockups for public health announcement board, resident registry, and ER diagram schema for 7 Sitio zones.
+  [Text] 3. Prototype Development: Working web prototype created with core modules: announcements, authentication, and basic visit logs.
+  [Text] 4. User Evaluation: Direct hands-on demonstration with BHWs in Poblacion; feedback collected on font size, forms, and map tracking.
+  [Text] 5. Prototype Refinement: Integrated real-time GPS coordinate logging, distance auditing, and digitized maternal/child sheets.
+  [Text] 6. System Testing & Deployment: Database constraint tests, role permission checks, and final deployment with ISO 25010 evaluation.
+  [Picture shape: Picture 9]
+
+==================================================
+SLIDE 12: No Title
+==================================================
+  [Text] CHAPTER III: METHODOLOGY
+  [Text] Three-Tier System Architecture
+  [Text] Barangay Health Worker Management System (BHWMS) • Poblacion, New Lucena, Iloilo • Capstone Defense
+  [Text] Three-Tier Architectural Structure:
+  [Text] 1. Presentation Tier (Client)
+  [Text] Standard web browsers on Desktop PCs at the Barangay Hall, laptops at the Health Center, and mobile smartphones used by BHWs in the field and residents at home.
+  [Text] 2. Application Logic Tier
+  [Text] Web Application Server managing business rules, role-based session control, visit scheduling, location checking, maternal/vaccine workflows, and reporting.
+  [Text] 3. Data Persistence Tier
+  [Text] Relational Database securely managing persistent storage for user accounts, household profiles, resident health index cards, GPS visit audit logs, and ISO surveys.
+  [Picture shape: Picture 9]
+
+==================================================
+SLIDE 13: No Title
+==================================================
+  [Text] CHAPTER III: METHODOLOGY
+  [Text] Use Case Diagrams: Administrative Roles
+  [Text] Barangay Health Worker Management System (BHWMS) • Poblacion, New Lucena, Iloilo • Capstone Defense
+  [Text] Role: Punong Barangay (Admin)
+  [Picture shape: Picture 8]
+  [Text] Role: Health Supervisor (Secretary)
+  [Picture shape: Picture 11]
+
+==================================================
+SLIDE 14: No Title
+==================================================
+  [Text] CHAPTER III: METHODOLOGY
+  [Text] Use Case Diagrams: Field & Resident Roles
+  [Text] Barangay Health Worker Management System (BHWMS) • Poblacion, New Lucena, Iloilo • Capstone Defense
+  [Text] Role: Barangay Health Worker (BHW)
+  [Picture shape: Picture 8]
+  [Text] Role: Barangay Resident
+  [Picture shape: Picture 11]
+
+==================================================
+SLIDE 15: No Title
+==================================================
+  [Text] CHAPTER III: METHODOLOGY
+  [Text] Activity Diagrams: Administrative Workflows
+  [Text] Barangay Health Worker Management System (BHWMS) • Poblacion, New Lucena, Iloilo • Capstone Defense
+  [Text] Admin Flow (Login → Fork Tracks → Join → Logout)
+  [Picture shape: Picture 8]
+  [Text] Secretary Flow (Login → Fork Tracks → Join → Logout)
+  [Picture shape: Picture 11]
+
+==================================================
+SLIDE 16: No Title
+==================================================
+  [Text] CHAPTER III: METHODOLOGY
+  [Text] Activity Diagrams: Field & Resident Workflows
+  [Text] Barangay Health Worker Management System (BHWMS) • Poblacion, New Lucena, Iloilo • Capstone Defense
+  [Text] BHW Flow (Login → Visits & GPS → Health Profiling → Join)
+  [Picture shape: Picture 8]
+  [Text] Resident Flow (Login → View Programs & Submit Requests)
+  [Picture shape: Picture 11]
+
+==================================================
+SLIDE 17: No Title
+==================================================
+  [Text] CHAPTER III: METHODOLOGY
+  [Text] Sequence Diagrams: Admin & Secretary Interactions
+  [Text] Barangay Health Worker Management System (BHWMS) • Poblacion, New Lucena, Iloilo • Capstone Defense
+  [Text] Admin Sequence (login() → Manage Users & Zones → Database)
+  [Picture shape: Picture 8]
+  [Text] Secretary Sequence (login() → Verify Visits & Health Records)
+  [Picture shape: Picture 11]
+
+==================================================
+SLIDE 18: No Title
+==================================================
+  [Text] CHAPTER III: METHODOLOGY
+  [Text] Sequence Diagrams: BHW & Resident Interactions
+  [Text] Barangay Health Worker Management System (BHWMS) • Poblacion, New Lucena, Iloilo • Capstone Defense
+  [Text] BHW Sequence (login() → Location Check → Save Visit)
+  [Picture shape: Picture 8]
+  [Text] Resident Sequence (login() → View Program → Submit Request)
+  [Picture shape: Picture 11]
+
+==================================================
+SLIDE 19: No Title
+==================================================
+  [Text] CHAPTER III: METHODOLOGY
+  [Text] Class Diagram & Relational Entity Structure
+  [Text] Barangay Health Worker Management System (BHWMS) • Poblacion, New Lucena, Iloilo • Capstone Defense
+  [Text] Core Domain Entities:
+  [Text] • users: User accounts, roles (admin, secretary, bhw, resident), credentials, phone.
+  [Text] • households: House number, Sitio zone (1 to 7), head of family, location coordinates.
+  [Text] • residents: Personal profile, birth date, civil status, maternal flag, vital conditions.
+  [Text] • bhw_assignments: Maps assigned health worker to specific Sitio.
+  [Text] • visit_schedules: Scheduled home visit date, status (scheduled, completed, cancelled).
+  [Text] • visit_logs: Actual visit date, GPS latitude/longitude, vitals, BHW notes.
+  [Text] • health_services: Health programs, target audience, schedule, venue, status.
+  [Text] • iso_evaluations: 24-item ISO/IEC 25010 ratings and qualitative feedback.
+  [Picture shape: Picture 9]
+
+==================================================
+SLIDE 20: No Title
+==================================================
+  [Text] CHAPTER III: METHODOLOGY
+  [Text] System Minimum Requirements Specification
+  [Text] Barangay Health Worker Management System (BHWMS) • Poblacion, New Lucena, Iloilo • Capstone Defense
+  [Table: 7 rows x 2 cols]
+    | Hardware Component | Minimum Specification |
+    | Processor (CPU) | Dual-Core 2.3 GHz or higher |
+    | Memory (RAM) | 4 GB minimum (8 GB recommended for host) |
+    | Storage Drive | 64 GB SSD / HDD (at least 5 GB free) |
+    | Input Devices | Keyboard, Mouse, Touchscreen sensor |
+    | Display Resolution | 1366 x 768 (Desktop) or Mobile screen |
+    | Network Adapter | Wi-Fi adapter or 100 Mbps Ethernet |
+  [Table: 7 rows x 2 cols]
+    | Software Component | Specification |
+    | Operating System | Windows 10/11, Linux, or macOS |
+    | Web Server | Apache HTTP Server (XAMPP / Web Host) |
+    | Programming Language | PHP 8.x (Responsive Web Backend) |
+    | Database Engine | MySQL / MariaDB Relational Database |
+    | Front-End Frameworks | Bootstrap 5.3, Vanilla CSS, FontAwesome |
+    | Mapping & Location | Interactive Mapping, Geolocation API |
+
+==================================================
+SLIDE 21: No Title
+==================================================
+  [Text] CHAPTER III: RESULTS & DISCUSSION
+  [Text] System Evaluation Results (ISO/IEC 25010 Standards)
+  [Text] Barangay Health Worker Management System (BHWMS) • Poblacion, New Lucena, Iloilo • Capstone Defense
+  [Text] Empirical Evaluation Overview:
+  [Text] • Evaluation Standard: ISO/IEC 25010 Software Quality Standards (24 questionnaire items across 8 characteristics).
+  [Text] • Respondents (N = 10):
+  [Text] - 5 IT Experts (ISAT U CICT Faculty members evaluating architecture, security, and usability).
+  [Text] - 5 Domain Experts (Punong Barangay, Rural Health Midwife, and active Barangay Health Workers).
+  [Text] • Rating Scale: 5-Point Likert Scale (4.21 - 5.00: Excellent).
+  [Text] • Overall Weighted Mean: 4.68 ('Excellent').
+  [Text] • Functional Suitability achieved highest rating (4.82), demonstrating complete alignment with barangay health needs.
+  [Table: 10 rows x 3 cols]
+    | ISO 25010 Quality Characteristic | Mean | Interpretation |
+    | 1. Functional Suitability | 4.82 | Excellent |
+    | 2. Performance Efficiency | 4.68 | Excellent |
+    | 3. Compatibility | 4.60 | Excellent |
+    | 4. Usability | 4.75 | Excellent |
+    | 5. Reliability | 4.70 | Excellent |
+    | 6. Security | 4.65 | Excellent |
+    | 7. Maintainability | 4.55 | Excellent |
+    | 8. Portability | 4.70 | Excellent |
+    | OVERALL WEIGHTED MEAN | 4.68 | EXCELLENT |
+
+==================================================
+SLIDE 22: No Title
+==================================================
+  [Text] SYSTEM DEMONSTRATION
+  [Text] Defense Panel Quick Login: Multi-Role Evaluation
+  [Text] Barangay Health Worker Management System (BHWMS) • Poblacion, New Lucena, Iloilo • Capstone Defense
+  [Text] 1-Click Role Login Feature for Instant Defense Examination:
+  [Text] Allows panelists to instantly toggle between different user roles without typing credentials to evaluate distinct workflows, interfaces, and permissions:
+  [Text] Admin (Punong Barangay)
+  [Text] Demo Access: admin / admin123
+  [Text] Demonstrates user management, Sitio zone assignments, health advisories, ISO survey analysis, and full barangay-wide summary auditing.
+  [Text] Secretary (Health Supervisor)
+  [Text] Demo Access: secretary / secretary123
+  [Text] Demonstrates visit schedule reviews, maternal care registries, infant immunization records, and printable operational health reports.
+  [Text] BHW (Health Worker)
+  [Text] Demo Access: bhw / bhw123
+  [Text] Demonstrates field visit execution, device coordinate capture, distance verification, vital signs recording, and resident health profiling.
+  [Text] Resident (Community Citizen)
+  [Text] Demo Access: resident / resident123
+  [Text] Demonstrates public clinic hours viewing, health announcements, family health index cards, and service assistance requests.
+
+==================================================
+SLIDE 23: No Title
+==================================================
+  [Text] SUMMARY & FUTURE WORK
+  [Text] Conclusion & Recommendations
+  [Text] Barangay Health Worker Management System (BHWMS) • Poblacion, New Lucena, Iloilo • Capstone Defense
+  [Text] PROJECT CONCLUSIONS:
+  [Text] • Elimination of Paper Vulnerability: Transitioned Barangay Poblacion from manual paper notebooks to a secure, organized relational database.
+  [Text] • Verified Field Accountability: Field visits are validated using device coordinates, ensuring accurate attendance and visit confirmation across all 7 Sitios.
+  [Text] • Digitized Frontline Trackers: Frontline maternal and immunization records are centralized and easily accessible without lost paper folders.
+  [Text] • Transparent Community Service: Community residents stay informed on clinic schedules and health advisories through the public web portal.
+  [Text] • High Software Quality: Received an overall mean rating of 4.68 ('Excellent') across all 8 characteristics of ISO/IEC 25010.
+  [Text] FUTURE RECOMMENDATIONS:
+  [Text] • Offline Native Synchronization: Develop an offline-first mobile client with local SQLite cache for field areas with intermittent signal.
+  [Text] • SMS Gateway Integration: Implement automated SMS notification broadcasts for infant vaccination schedules and clinic announcements.
+  [Text] • Biometric Patient Identification: Introduce fingerprint or QR code identification for expedited household and resident verification.
+  [Text] • Municipal RHU Integration: Establish automated electronic data exchange with the New Lucena Municipal Rural Health Office.
+
+==================================================
+SLIDE 24: No Title
+==================================================
+  [Text] MARAMING SALAMAT PO!
+  [Text] Barangay Health Worker Management System (BHWMS)Featuring Public Community Health Services Portal
+  [Text] Barangay Poblacion, Municipality of New Lucena, Province of IloiloInquiries, Deliberations & Technical Q&A

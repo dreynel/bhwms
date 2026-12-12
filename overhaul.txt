@@ -1,0 +1,606 @@
+PROJECT OVERHAUL PROMPT: Barangay Health Worker (BHW) Management System — Philippines
+Project Overview
+I want to comprehensively overhaul my existing Barangay Health Worker (BHW) Management System for use in the Philippines.
+
+The purpose of the system is to help barangay health personnel manage BHWs, resident information, household records, health service activities, and reports, while also keeping residents informed about upcoming barangay health services, medical missions, immunization schedules, prenatal services, nutrition programs, and other community health activities.
+
+This is an overhaul of an existing system, not necessarily a request to build a completely new application from scratch.
+
+Important: First inspect the existing codebase, database schema, user interfaces, authentication, workflows, and implemented features. Preserve working functionality where appropriate. Identify outdated processes, missing modules, duplicated functionality, usability problems, and security weaknesses before implementing changes.
+
+Do not arbitrarily replace the existing technology stack or remove existing data.
+
+1. Main System Objectives
+The overhauled system must accomplish these goals:
+
+Digitize and organize BHW operations.
+Maintain resident and household records organized by purok or sitio.
+Record authorized community health activities, household visits, referrals, and follow-ups.
+Enable barangay health personnel to publish upcoming health services with specific dates, times, venues, requirements, and eligibility information.
+Allow residents to view public health announcements without creating an account.
+Offer optional resident accounts for personalized notifications, appointment requests, and other permitted self-service features.
+Help residents stay informed about new announcements, reminders, schedule changes, and cancellations.
+Provide dashboards and reports for authorized personnel.
+Protect sensitive personal and health information in accordance with applicable Philippine laws and regulations.
+The system must be practical for barangay health centers, including users who have limited technical experience or unreliable internet access.
+
+2. User Roles and Access Control
+Implement role-based access control with clearly defined permissions.
+
+A. System Administrator
+The administrator should be able to:
+
+Manage user accounts and assigned roles.
+Create, edit, deactivate, and reactivate BHW accounts.
+Configure barangay information, puroks, sitios, and system settings.
+Manage access permissions.
+Review audit logs.
+Configure notification settings.
+Manage data backups and authorized exports.
+View system-wide reports according to assigned permissions.
+B. Barangay Health Officer or Authorized Health Personnel
+The authorized health officer should be able to:
+
+Review BHW assignments and activity records.
+Publish and manage health service announcements.
+Create health programs and schedules.
+Review resident follow-up lists and referrals.
+Monitor program participation and service coverage.
+Generate authorized health reports.
+Approve announcements before publication when an approval workflow is enabled.
+C. Barangay Health Worker
+BHW users should be able to:
+
+View their assigned households and residents.
+Register new residents and households.
+Update permitted resident information.
+Record household visits and community health activities.
+Document health observations and authorized services.
+Record referrals and follow-up requirements.
+View upcoming barangay health programs.
+Share approved public announcements with assigned households.
+View assigned tasks and follow-up reminders.
+Generate only the reports allowed by their permissions.
+BHWs must not automatically receive unrestricted access to every resident's sensitive health records.
+
+D. Resident / Public User
+The resident-facing functionality should be designed around two access levels.
+
+Public users without accounts:
+
+View published health service announcements.
+Browse upcoming health activities by date or category.
+View the service date, time, location, eligibility, requirements, and contact information.
+See whether a schedule has changed or an activity has been cancelled.
+Access general health education announcements approved for public distribution.
+Residents with optional accounts:
+
+Register for an account if they want additional functionality.
+Manage their own permitted profile information.
+Receive personalized notifications where available.
+Request appointments or reserve slots for programs that support reservations.
+View their own permitted appointment details and reminders.
+Manage notification preferences.
+Cancel or update their own requests when allowed.
+Do not require resident registration simply to read public health announcements.
+
+Do not allow residents to access other residents' profiles, BHW administrative tools, confidential records, or internal reports.
+
+3. BHW Management Module
+Improve the BHW management workflow.
+
+Required features:
+
+Create and update BHW profiles.
+Store necessary identification and contact information.
+Record assigned purok or sitio.
+Record employment or volunteer status where applicable.
+Maintain training and qualification records.
+Track schedules, attendance, and completed activities where required.
+Assign households to individual BHWs.
+View each BHW's assigned workload.
+Track completed and pending household visits.
+Maintain a record of relevant changes to BHW assignments.
+Do not implement payroll, allowances, or incentive calculations unless they are part of the existing system or explicitly required by the barangay.
+
+4. Resident and Household Management Module
+Create a centralized resident registry managed by authorized personnel.
+
+Required features:
+
+Register residents and households.
+Generate a unique internal resident ID.
+Record necessary demographic information.
+Record household address and purok or sitio.
+Link residents to their household records.
+Assign households to a designated BHW.
+Search, filter, and sort resident records.
+Update resident details and document record changes.
+Detect possible duplicate registrations.
+Record inactive, transferred, or deceased status only when appropriate and authorized.
+Maintain resident registration dates and record provenance.
+Support authorized data correction.
+Avoid collecting unnecessary personal information. Apply appropriate validation to required fields.
+
+A resident's public portal account must be separate from their internal health record. If a resident chooses to create an account, use a secure, verified process to link that account to the correct resident record without exposing private information.
+
+Do not assume that creating a resident profile automatically means the resident has an online account.
+
+5. Health Services Announcement and Publication Module
+This is one of the most important modules because the system must keep residents informed about upcoming barangay health services.
+
+Allow authorized health personnel to create, edit, preview, publish, archive, and cancel announcements.
+
+Each announcement should support:
+
+Health service or program title.
+Description.
+Service category.
+Event date.
+Start and end times.
+Venue or location.
+Intended beneficiaries or eligibility criteria.
+Required documents or preparation instructions.
+Available slots, if applicable.
+Registration requirements, if applicable.
+Contact person or official contact details.
+Publication date.
+Announcement status.
+Schedule changes and cancellation details.
+Optional poster, image, or attachment.
+Last updated timestamp.
+Suggested service categories include:
+
+General medical consultations.
+Immunization and vaccination programs.
+Maternal and prenatal care.
+Postnatal services.
+Child health and growth monitoring.
+Nutrition and feeding programs.
+Family planning education and services.
+Dental health activities.
+Blood pressure screening and other authorized screening services.
+Dengue prevention and sanitation campaigns.
+Medical missions.
+Health education seminars.
+Other approved barangay health programs.
+Announcement statuses
+Support clearly defined statuses such as:
+
+Draft
+Pending approval, if applicable
+Published
+Rescheduled
+Cancelled
+Completed
+Archived
+Only published announcements should appear in the public portal. Drafts and internal notes must remain private.
+
+Announcement lifecycle
+Implement this workflow:
+
+Authorized personnel create an announcement.
+The system validates required information.
+The announcement is saved as a draft or submitted for approval.
+The authorized user publishes the announcement.
+The public portal displays the published information.
+Available notification channels distribute the announcement.
+Changes to the date, time, venue, or status trigger appropriate update notifications.
+Completed or outdated activities are marked accordingly and remain accessible in the appropriate historical views.
+Prevent accidental publication of incomplete announcements.
+
+6. Public Health Information Portal
+Create a clean, responsive, mobile-friendly portal that residents can access without logging in.
+
+The public portal should contain:
+
+Homepage
+Barangay name and health center identity.
+Featured upcoming health services.
+Recently published announcements.
+Important schedule changes.
+Cancelled activity notices where relevant.
+A clear link to view all upcoming activities.
+Health Services Listing
+List and calendar views.
+Search by program name.
+Filters by date and service category.
+Upcoming, ongoing, and completed activity sections.
+Clear status labels.
+Pagination or another suitable approach for large announcement lists.
+Health Service Details
+Display all relevant event information in a readable format:
+
+Title and description.
+Date and time.
+Venue.
+Intended beneficiaries.
+Requirements.
+Registration instructions.
+Official contact information.
+Last updated information.
+Schedule changes and cancellation notices.
+Health Education and General Announcements
+Allow authorized staff to publish approved health education materials and general community notices.
+
+Do not publish private patient information, individual diagnoses, resident medical histories, or confidential internal documents on public pages.
+
+7. Notification and Reminder Module
+Develop a notification system that supports the available channels and can be extended later.
+
+In-app or website notifications
+New health service announcements.
+Upcoming event reminders.
+Appointment confirmations.
+Schedule changes.
+Event cancellations.
+Other relevant updates.
+Optional SMS notifications
+If an SMS provider is configured:
+
+Notify opted-in residents about relevant health services.
+Send reminders before scheduled activities.
+Send schedule changes and cancellation notices.
+Record delivery status where the provider supports it.
+Handle provider errors and failed messages.
+Avoid duplicate notifications.
+Do not assume SMS delivery is free or automatically available. Design a provider integration that can be configured with appropriate credentials and costs.
+
+Resident notification preferences
+Allow residents with accounts to select available notification channels.
+Record appropriate consent for optional notifications.
+Allow residents to change preferences or withdraw consent where applicable.
+Keep necessary service communications and optional promotional communications appropriately distinguished.
+Notification reliability
+Send notifications only after the relevant announcement is successfully published or updated.
+Use a queue or retry mechanism where supported by the existing architecture.
+Prevent duplicate sends during retries.
+Keep an appropriate delivery log.
+Never expose a resident's private health details in lock-screen messages or public notifications.
+If no SMS provider is configured, website announcements must still work correctly.
+
+8. Optional Resident Accounts and Appointment Requests
+Implement resident accounts as an optional extension, not a prerequisite for accessing public announcements.
+
+Account features may include:
+
+Registration and secure authentication.
+Account verification.
+Secure resident-record linking.
+Profile management.
+Notification preferences.
+Appointment requests.
+Reservation management when a program supports limited slots.
+Appointment reminders.
+Request cancellation and status tracking.
+For appointment requests, support statuses such as:
+
+Pending
+Confirmed
+Rejected, with an appropriate explanation
+Cancelled
+Completed
+Only enable slot limits and automatic confirmation where the health program supports them. Do not assume that every free health service requires an appointment.
+
+Provide a clear alternative for residents who cannot register online, such as requesting assistance from a BHW.
+
+Do not expose internal resident IDs, private records, or account information through guessable URLs.
+
+9. Health Visit and Service Records Module
+Provide a structured way for authorized BHWs and health personnel to document their activities.
+
+Required features:
+
+Household visit records.
+Date and time of visit.
+Assigned BHW.
+Resident or household associated with the visit.
+Type of service provided.
+Relevant observations and measurements within the user's authorized role.
+Health education provided.
+Referral details where appropriate.
+Follow-up requirements.
+Next scheduled visit, if applicable.
+Notes with appropriate access restrictions.
+Allow authorized personnel to view a resident's relevant service history.
+
+Keep public announcements separate from private service records.
+
+Do not implement diagnostic or treatment recommendations that exceed the user's professional authority.
+
+10. Maternal and Child Health Monitoring
+Provide dedicated tracking features for authorized health personnel, where applicable.
+
+Possible features:
+
+Pregnancy and prenatal follow-up tracking.
+Postnatal visit records.
+Child growth monitoring.
+Nutrition monitoring.
+Immunization schedules and completed-dose records.
+Missed or overdue service indicators.
+Follow-up reminders.
+Referral tracking.
+Use configurable schedules appropriate to the applicable health program. Avoid hardcoding medical schedules without validating them against current official guidance.
+
+Restrict access to sensitive maternal and child health records.
+
+11. Household Visits and Follow-up Tasks
+Develop a task-management workflow for BHWs.
+
+Required features:
+
+Assign household visits.
+Schedule follow-up activities.
+Display upcoming and overdue tasks.
+Record visit outcomes.
+Reschedule missed visits.
+Record referrals requiring follow-up.
+Filter tasks by BHW, purok, date, and status.
+Display progress indicators for assigned activities.
+Example statuses:
+
+Pending
+Scheduled
+In progress
+Completed
+Rescheduled
+Unable to contact
+Referred
+Provide a clear distinction between overdue tasks and completed tasks.
+
+12. Medicine and Medical Supply Inventory
+If inventory is relevant to the existing system, maintain:
+
+Medicine and supply catalogues.
+Stock received and released.
+Current quantities.
+Expiration dates.
+Lot or batch numbers where appropriate.
+Low-stock notifications.
+Expired-stock warnings.
+Stock movement history.
+Authorized inventory reports.
+Do not automatically treat a medicine as available for a resident or allow dispensing outside the applicable workflow and personnel authorization.
+
+13. Dashboard and Reporting Module
+Create dashboards appropriate to each user role.
+
+Administrator dashboard
+Total registered residents.
+Total households.
+Active BHW accounts.
+Published announcements.
+Upcoming health activities.
+System activity summaries.
+Pending administrative tasks.
+BHW dashboard
+Assigned households.
+Upcoming visits.
+Pending follow-ups.
+Completed activities.
+Relevant upcoming health programs.
+Notifications and task reminders.
+Authorized health officer dashboard
+Resident and household coverage.
+Health service activity summaries.
+Maternal and child health follow-up indicators.
+Referrals and pending follow-ups.
+Program participation.
+BHW activity summaries.
+Upcoming events.
+Public resident dashboard
+Upcoming health services.
+Recently published announcements.
+Schedule changes.
+Health education materials.
+Appointment details for authenticated residents, if implemented.
+Reports
+Support relevant filters, including:
+
+Date range.
+Purok or sitio.
+Assigned BHW.
+Health service category.
+Program.
+Record status.
+Provide printable reports and authorized CSV or spreadsheet exports where appropriate.
+
+Avoid including unnecessary personal information in summary reports. Restrict identifiable health reports to authorized users.
+
+Do not use invented sample counts as real operational statistics.
+
+14. Security, Privacy, and Philippine Requirements
+The system must be designed with the Philippine Data Privacy Act of 2012 (Republic Act No. 10173) and applicable implementing rules and health-data requirements in mind.
+
+Implement appropriate safeguards, including:
+
+Role-based permissions.
+Secure password storage.
+Secure session management.
+Server-side authorization checks.
+Input validation.
+Protection against common web vulnerabilities.
+Appropriate encryption in transit and at rest.
+Audit logging for sensitive record access and changes.
+Backup and recovery procedures.
+Data retention and disposal rules.
+Appropriate privacy notices and consent workflows where required.
+Restricted access to health information.
+Secure account recovery.
+Protection against unauthorized record linking.
+Safe handling of exports and downloaded reports.
+Do not treat a login screen as sufficient security.
+
+Do not expose sensitive health information through public APIs, browser logs, notification messages, URLs, or unrestricted exports.
+
+Use only the minimum personal information necessary for each workflow.
+
+Determine which privacy notices, lawful bases, consent mechanisms, retention policies, and organizational approvals are appropriate for the actual deployment. Do not assume consent is the only possible lawful basis for every processing activity.
+
+15. Mobile-Friendly and Low-Connectivity Design
+The system should:
+
+Work well on smartphones, tablets, laptops, and desktop computers.
+Use responsive layouts.
+Provide clear buttons and readable text.
+Use accessible forms and understandable validation messages.
+Minimize unnecessary page reloads.
+Provide useful loading, success, empty, and error states.
+Handle intermittent internet connections gracefully.
+If offline data entry is implemented, protect locally stored sensitive information, handle conflicting updates, and securely synchronize records when connectivity returns.
+
+Do not claim offline support unless it is actually implemented and tested.
+
+16. Database and Technical Architecture
+Before changing the database:
+
+Inspect the existing schema and relationships.
+Identify duplicate, redundant, and missing tables.
+Preserve existing data and established identifiers where practical.
+Plan database migrations.
+Add appropriate foreign keys, indexes, uniqueness constraints, and validation.
+Separate authentication accounts from resident profiles.
+Separate public announcement records from confidential health records.
+Design relationships among residents, households, BHW assignments, health visits, announcements, notifications, and appointments.
+Potential entities may include:
+
+Users
+Roles and Permissions
+BHW Profiles
+Resident Profiles
+Households
+Puroks or Sitios
+Household Assignments
+Health Visits
+Referrals
+Follow-up Tasks
+Health Programs
+Health Announcements
+Announcement Updates
+Notification Preferences
+Notifications
+Notification Delivery Logs
+Appointment Requests
+Inventory Items and Stock Movements, if needed
+Audit Logs
+Treat these as a proposed model, not a mandatory list of tables. Reuse appropriate existing structures and avoid unnecessary duplication.
+
+Do not delete production data or perform destructive migrations without a verified backup and an explicit migration plan.
+
+17. UI/UX Overhaul
+Review the entire existing interface and improve:
+
+Navigation and information architecture.
+Dashboard layouts.
+Form design.
+Tables and filters.
+Search functionality.
+Mobile usability.
+Accessibility.
+Consistency of typography, spacing, colors, and components.
+Empty states and error handling.
+Confirmation dialogs for destructive actions.
+Success messages and validation feedback.
+Use separate navigation menus for administrators, BHWs, and residents.
+
+The public portal should emphasize upcoming health services and announcements rather than internal administrative statistics.
+
+Avoid unnecessary complexity, redundant forms, and features that are not relevant to actual barangay workflows.
+
+Preserve the existing visual identity where appropriate, but improve the interface when the current design makes the system difficult to use.
+
+18. Implementation Process
+Do not immediately rewrite the whole application.
+
+Follow this process:
+
+Phase 1: Existing System Audit
+Inspect the project structure and technology stack.
+Review the database schema.
+Review all routes, pages, components, and APIs.
+Identify implemented and missing features.
+Document current user roles and workflows.
+Identify security and data integrity concerns.
+Produce a prioritized gap analysis.
+Phase 2: System Design
+Propose the revised system architecture.
+Define user roles and permissions.
+Design updated workflows.
+Propose database migrations.
+Define the public announcement lifecycle.
+Define resident account and notification behavior.
+Identify required third-party services and configuration.
+Phase 3: Core System Improvements
+Improve authentication and access control.
+Refine BHW management.
+Improve resident and household registration.
+Improve assignments and household visits.
+Add follow-up task management.
+Phase 4: Public Health Services Portal
+Implement public announcements.
+Add event search, filters, and calendar views.
+Implement publishing, rescheduling, and cancellation workflows.
+Add public health information pages.
+Ensure private records never appear in public views.
+Phase 5: Notifications and Resident Accounts
+Add optional resident registration and authentication.
+Implement account linking securely.
+Add notification preferences.
+Implement website notifications.
+Integrate SMS only when configured.
+Add appointment requests only where appropriate.
+Phase 6: Reports and Additional Modules
+Improve dashboards and reporting.
+Implement maternal and child health monitoring where needed.
+Improve inventory if required.
+Add audit logs and backup procedures.
+Phase 7: Testing and Validation
+Test every user role.
+Test authentication and authorization.
+Test announcement creation and publication.
+Test rescheduling and cancellation notifications.
+Test resident account linking.
+Test appointment requests.
+Test data validation and duplicate detection.
+Test mobile layouts.
+Test database migrations and backups.
+Test privacy and access-control boundaries.
+Verify that existing functionality remains operational.
+19. Development Rules
+Follow these rules throughout implementation:
+
+Work with the existing codebase instead of blindly generating a replacement.
+Do not remove working features without a documented reason.
+Do not invent existing tables, API endpoints, dependencies, or framework capabilities.
+Do not hardcode passwords, API keys, or provider credentials.
+Do not expose private health records to public users.
+Do not require resident accounts for public health announcements.
+Do not implement notification integrations that depend on unconfigured external services without providing a clear configuration path.
+Do not use fabricated statistics as real data.
+Use database migrations for schema changes.
+Implement server-side validation and authorization.
+Follow the existing project's coding conventions unless there is a clear reason to change them.
+Add tests for critical workflows and security boundaries.
+Document environment variables, setup instructions, migrations, and external service configuration.
+If information is missing, inspect the codebase first and ask only questions that materially affect implementation.
+Do not merely produce mockups or placeholder buttons when actual functionality is requested.
+20. Expected Deliverables
+After reviewing the existing system, provide:
+
+An audit of the current system.
+A prioritized list of proposed improvements.
+The revised module and permission structure.
+Updated workflows.
+A database migration plan.
+An implementation plan ordered by priority.
+The actual code changes, implemented incrementally.
+Tests for critical features.
+Setup and deployment instructions.
+Documentation of newly implemented functionality and any remaining limitations.
+For every implemented feature, explain what changed, where it is located, how it works, and how it was tested.
+
+Final Instruction
+Begin by inspecting the existing project and reporting your findings. Then propose a migration-safe implementation plan and proceed with the overhaul in manageable stages.
+
+The final system should function as an integrated BHW Management and Community Health Services Information System that supports health workers, organizes community health records, and helps residents stay informed about upcoming barangay health services without forcing them to create accounts just to access public announcements.
