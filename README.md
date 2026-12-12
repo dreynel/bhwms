@@ -119,17 +119,16 @@ All default accounts are configured with the password: **`password`**
 
 ## 💻 Local Transfer & Setup (XAMPP / Local MySQL)
 
-Follow these steps to run BHWMS locally on any computer:
+### Quick 1-Click Start (Recommended for Students)
+1. Install **XAMPP** (PHP 8.x + MySQL/MariaDB).
+2. Copy or clone the project folder anywhere (e.g., `C:\xampp\htdocs\BHWMS`).
+3. Double-click **`setuprun.bat`**.
+   - It automatically detects PHP/XAMPP, starts MySQL if needed, creates the `bhwms` database, imports `bhwms_database.sql` (only if not yet set up), opens your browser to `http://localhost:8000`, and starts the server.
 
-1. **Install XAMPP** (PHP 8.x + MySQL/MariaDB) and start **Apache** and **MySQL** in the XAMPP Control Panel.
-2. **Place the project folder** inside your XAMPP web root:
-   - `C:\xampp\htdocs\BHWMS` (or `D:\xampp\htdocs\BHWMS`, or clone directly with `git clone https://github.com/dreynel/bhwms.git BHWMS`).
-3. **Import the Database**:
-   - Open `http://localhost/phpmyadmin`
-   - Create a new database named **`bhwms`**
-   - Click **Import**, select **`bhwms_database.sql`** from the project root, and click **Go**.
-4. **Open the Application**:
-   - Via XAMPP Apache: `http://localhost/BHWMS/`
-   - Or double-click **`run.bat`** (auto-detects PHP from PATH or XAMPP) and visit `http://localhost:8000/`.
+### Manual XAMPP Apache Setup
+1. Start **Apache** and **MySQL** in the XAMPP Control Panel.
+2. Place the project folder inside `htdocs\BHWMS` (e.g., `C:\xampp\htdocs\BHWMS`).
+3. Open `http://localhost/phpmyadmin`, create a database named **`bhwms`**, and import **`bhwms_database.sql`**.
+4. Open `http://localhost/BHWMS/` in your browser (or double-click **`run.bat`** for `http://localhost:8000/`).
 
 *(Default local database settings in `config/database.php` use host `127.0.0.1`, database `bhwms`, user `root`, empty password `""`. If your local MySQL uses a password, create `config/database.local.php` to override it without affecting git.)*
