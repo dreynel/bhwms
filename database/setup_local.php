@@ -48,7 +48,12 @@ foreach ($hostsToTry as $host) {
 if ($pdo === null) {
     fwrite(STDERR, "[ERROR] Could not connect to MySQL ({$dbHost}:{$dbPort} as '{$dbUser}').\n");
     fwrite(STDERR, "        Details: {$lastError}\n");
-    fwrite(STDERR, "        Please start MySQL in XAMPP Control Panel and try again.\n");
+    if (stripos($lastError, 'Access denied') !== false || strpos($lastError, '[1045]') !== false) {
+        fwrite(STDERR, "        Your local MySQL requires a different username/password.\n");
+        fwrite(STDERR, "        Create config/database.local.php with your local DB_USER / DB_PASS (ignored by git).\n");
+    } else {
+        fwrite(STDERR, "        Please start MySQL in XAMPP Control Panel and try again.\n");
+    }
     exit(1);
 }
 
